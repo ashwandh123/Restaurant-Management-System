@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "name": "Ashwandh",
+      "email": "ash@gmail.com",
+      "password": "Ash123",
+      "phone": "9962162200",
+      "address": "adayr",
+      "securityAnswer": "wolf",
+      "role": "user"
+    },
+    {
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "Admin123",
+      "role": "admin"
+    },
+    {
+      "name": "Sundar",
+      "email": "emp1@gmail.com",
+      "password": "Emp123",
+      "phone": "9444333123",
+      "address": "Porur",
+      "role": "employee",
+      "salary": 10000
+    },
+    {
+      "name": "Surendar",
+      "email": "emp2@gmail.com",
+      "password": "Emp123",
+      "phone": "9444333124",
+      "address": "Porur",
+      "role": "employee",
+      "salary": 10000
+    }
+  ],
+  "orders": [],
+  "reservations": []
+}
